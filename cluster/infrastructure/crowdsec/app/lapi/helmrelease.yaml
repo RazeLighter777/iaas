@@ -44,14 +44,10 @@ spec:
             secretKeyRef:
               name: crowdsec-db-secret
               key: password
-        # Auto-enroll the LAPI into the CrowdSec console on startup.
-        - name: ENROLL_INSTANCE_NAME
-          value: "iaas"
-        - name: ENROLL_KEY
-          valueFrom:
-            secretKeyRef:
-              name: crowdsec-lapi-shared
-              key: enrollKey
+        # Console auto-enroll (ENROLL_KEY / ENROLL_INSTANCE_NAME) removed 2026-12-14: the
+        # entrypoint's `cscli console enroll` got "Forbidden" from api.crowdsec.net and
+        # exits, which kept the LAPI in CrashLoopBackOff for weeks. The instance is already
+        # enrolled as "iaas"; re-add with a fresh key from the console if it drops off.
         # Consumed by config/notifications/discord.yaml via ${VAR} expansion.
         - name: DISCORD_WEBHOOK_URL
           valueFrom:
