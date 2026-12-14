@@ -35,7 +35,7 @@ spec:
         cnpg.io/skipEmptyWalArchiveCheck: "true"
       storage:
         storageClass: longhorn-fast-unreplicated-strictlocal
-        size: 50Gi
+        size: 80Gi
       walStorage:
         size: 30Gi
         storageClass: longhorn-fast-unreplicated-strictlocal

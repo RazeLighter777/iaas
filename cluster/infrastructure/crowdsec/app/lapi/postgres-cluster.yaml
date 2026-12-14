@@ -9,7 +9,7 @@ spec:
   enableSuperuserAccess: true
   primaryUpdateStrategy: unsupervised
   storage:
-    size: 5Gi
+    size: 10Gi
     storageClass: longhorn-fast-unreplicated-strictlocal
   monitoring:
     enablePodMonitor: true
