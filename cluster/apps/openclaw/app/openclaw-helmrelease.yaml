@@ -29,7 +29,7 @@ spec:
           app:
             image:
               repository: ghcr.io/openclaw/openclaw
-              tag: 2026.4.25-beta.1@sha256:9bfa0902bb76441a0b0518c57df18a85aa7ca35c3143792a26780516aa942103
+              tag: 2026.12.18-beta.1@sha256:2019e09e7165976bab9c6a33391cf7b9b505e2c17b01c66e2c2a7889fced54f1
               pullPolicy: IfNotPresent
             command:
               - /bin/sh
