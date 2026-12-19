@@ -38,7 +38,7 @@ spec:
           main:
             image:
               repository: mbentley/omada-controller
-              tag: 5.13@sha256:bcabcfaf73e5b75b09fa2dcb1db9e7cf498960d851556b1c52742fb67729fcd9
+              tag: 6.4@sha256:5f838e45debd3f21e2ad2cf226a11f5edcf529b3487c853021621d004afeebe9
             env:
               TZ: America/New_York
               MANAGE_HTTP_PORT: "8088"
