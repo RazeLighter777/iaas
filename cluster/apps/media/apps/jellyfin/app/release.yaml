@@ -68,6 +68,9 @@ spec:
               - path: /media/anime/
                 subPath: anime
                 readOnly: true
+              - path: /media/shows/
+                subPath: shows
+                readOnly: true
       jellyfin-db-volume:
         enabled: true
         size: 10Gi
